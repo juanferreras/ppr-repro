@@ -1,48 +1,48 @@
 {
-    "name": "ppr-repro",
-    "version": "1.2.0",
-    "private": true,
-    "scripts": {
-        "build": "next build",
-        "dev": "next dev",
-        "preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
-        "deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy",
-        "upload": "opennextjs-cloudflare build && opennextjs-cloudflare upload",
-        "cf-typegen": "wrangler types --env-interface CloudflareEnv cloudflare-env.d.ts",
-        "typecheck": "tsc --noEmit --incremental false"
+  "name": "ppr-repro",
+  "version": "1.2.0",
+  "private": true,
+  "scripts": {
+    "build": "next build",
+    "dev": "next dev",
+    "preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
+    "deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy",
+    "upload": "opennextjs-cloudflare build && opennextjs-cloudflare upload",
+    "cf-typegen": "wrangler types --env-interface CloudflareEnv cloudflare-env.d.ts",
+    "typecheck": "tsc --noEmit --incremental false"
+  },
+  "browserslist": [
+    "defaults and fully supports es6-module",
+    "maintained node versions"
+  ],
+  "dependencies": {
+    "@opennextjs/cloudflare": "1.17.1",
+    "@tailwindcss/typography": "^0.5.16",
+    "next": "16.1.6",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "tailwindcss": "^3.4.17",
+    "tailwindcss-animate": "^1.0.7"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.1",
+    "@types/react": "19.2.2",
+    "@types/react-dom": "19.2.2",
+    "autoprefixer": "^10.4.21",
+    "babel-plugin-react-compiler": "^1.0.0",
+    "postcss": "^8.5.5",
+    "typescript": "^5.8.3",
+    "wrangler": "4.71.0"
+  },
+  "pnpm": {
+    "overrides": {
+      "@types/react": "19.2.2",
+      "@types/react-dom": "19.2.2"
     },
-    "browserslist": [
-        "defaults and fully supports es6-module",
-        "maintained node versions"
-    ],
-    "dependencies": {
-        "@opennextjs/cloudflare": "^1.16.5",
-        "@tailwindcss/typography": "^0.5.16",
-        "next": "16.2.0-canary.46",
-        "react": "19.2.3",
-        "react-dom": "19.2.3",
-        "tailwindcss": "^3.4.17",
-        "tailwindcss-animate": "^1.0.7"
-    },
-    "devDependencies": {
-        "@types/node": "^24.0.1",
-        "@types/react": "19.2.2",
-        "@types/react-dom": "19.2.2",
-        "autoprefixer": "^10.4.21",
-        "babel-plugin-react-compiler": "^1.0.0",
-        "postcss": "^8.5.5",
-        "typescript": "^5.8.3",
-        "wrangler": "^4.65.0"
-    },
-    "pnpm": {
-        "overrides": {
-            "@types/react": "19.2.2",
-            "@types/react-dom": "19.2.2"
-        },
-        "onlyBuiltDependencies": [
-            "esbuild",
-            "node",
-            "workerd"
-        ]
-    }
+    "onlyBuiltDependencies": [
+      "esbuild",
+      "node",
+      "workerd"
+    ]
+  }
 }

@@ -1,6 +1,8 @@
 import RenderResults from '@/app/render-results'
 import { Suspense } from 'react'
 
+const HOME_PAYLOAD_BYTES = 7 * 1024
+
 export default function HomePage() {
     return (
         <main className="flex min-h-[60vh] flex-col items-center justify-center gap-8 text-center">
@@ -19,7 +21,7 @@ export default function HomePage() {
                             </div>
                         }
                     >
-                        <RenderResults /> 
+                        <RenderResults totalPayloadBytes={HOME_PAYLOAD_BYTES} /> 
                     </Suspense>
         </div>
     
